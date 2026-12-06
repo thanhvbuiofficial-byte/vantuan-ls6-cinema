@@ -1,0 +1,113 @@
+/* ==========================================================================
+   FILE CODE CỦA HỌC SINH (css/style.css)
+   Hoàn thiện 2 TODO bên dưới (TODO A và TODO D) theo hướng dẫn trên slide Buổi 6.
+   Phần Navbar và Hero Banner đã được làm sẵn để em giữ nguyên và tham khảo.
+   ========================================================================== */
+
+/* TODO A (Trang Register / Login): Chia card đăng nhập thành 2 cột cân đối
+   Gợi ý viết code tại đây:
+   .auth-card {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 32px;
+     align-items: center;
+   }
+   .auth-visual img {
+     width: 100%;
+     aspect-ratio: 4 / 3;
+     object-fit: cover;
+     border-radius: 14px;
+     border: 1px solid #e5e7eb;
+   }
+   @media (max-width: 768px) {
+     .auth-card { grid-template-columns: 1fr; }
+     .auth-visual { display: none; }
+   } */
+
+
+/* NAVBAR TRANG CHỦ (Đã dựng sẵn: dàn Brand sang trái, các nút sang phải) */
+.nav-inner {
+  min-height: 68px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* HERO BANNER (Đã dựng sẵn: phủ nền ảnh tối + chia chữ bên trái, poster bên phải) */
+.hero-banner {
+  position: relative;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  padding-block: 48px;
+  background:
+    linear-gradient(90deg, rgba(15, 16, 20, 0.94) 10%, rgba(15, 16, 20, 0.55) 60%, rgba(15, 16, 20, 0.82) 100%),
+    url("../images/hero-backdrop.jpg") center / cover no-repeat;
+  border-bottom: 1px solid var(--cinema-border);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-title {
+  margin-bottom: 12px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.hero-desc {
+  margin-bottom: 22px;
+  max-width: 56ch;
+  color: var(--cinema-muted);
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-poster {
+  width: min(100%, 240px);
+  justify-self: center;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.55);
+}
+
+/* TODO D (Hàng Poster Phim): Xếp 6 poster gọn đẹp, KHÔNG bị méo ảnh!
+   Gợi ý viết code tại đây:
+   .movie-row {
+     display: grid;
+     grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+     gap: 18px;
+   }
+   .movie-poster {
+     width: 100%;
+     aspect-ratio: 2 / 3;
+     object-fit: cover;
+   }
+   Viết xong hãy thử xóa dòng object-fit: cover ở .movie-poster xem ảnh có bị giãn không nhé! */
+
+
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-poster {
+    display: none;
+  }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký · NOVAxLH Cinema (Starter)</title>
+  <link rel="stylesheet" href="css/cinema.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <section>
+      <a href="index.html" class="brand" style="color:#111827;margin-bottom:14px;">
+        <span>NOVAxLH <span class="brand-accent">Cinema</span></span>
+      </a>
+      <h1 class="auth-heading">Register</h1>
+      <p class="auth-sub">Tạo tài khoản xem phim mới trên NOVAxLH Cinema.</p>
+
+      <form id="register-form">
+        <!-- Ô 1 đã làm mẫu sẵn cho em -->
+        <div class="form-group">
+          <label for="reg-username">Username</label>
+          <input id="reg-username" type="text" class="form-input" placeholder="Nhập tên hiển thị..." required>
+        </div>
+
+        <!-- TODO 1A: Viết thêm 1 <div class="form-group"> cho Email (type="email", required) -->
+
+        <!-- TODO 1B: Viết thêm 1 <div class="form-group"> cho Password (type="password", minlength="6", required) -->
+
+        <button type="submit" class="btn btn-red" style="width:100%;margin-top:6px;">
+          Create new account
+        </button>
+
+        <p id="auth-msg" class="auth-msg" role="status"></p>
+      </form>
+
+      <p class="auth-switch">
+        Đã có tài khoản?
+        <!-- TODO 1C: Sửa href="#" thành liên kết tới login.html -->
+        <a href="#">Đăng nhập ngay</a>
+      </p>
+      <p class="auth-switch">
+        <a href="index.html" style="color:#4b5563;">&larr; Quay lại Trang chủ</a>
+      </p>
+    </section>
+
+    <aside class="auth-visual">
+      <img src="images/auth-cinema.jpg" alt="Phòng chiếu phim rạp NOVAxLH Cinema">
+    </aside>
+  </main>
+
+  <script src="js/auth-demo.js"></script>
+</body>
+</html>

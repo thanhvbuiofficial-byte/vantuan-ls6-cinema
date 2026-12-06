@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVAxLH Cinema · Trang chủ (Starter P1)</title>
+  <link rel="stylesheet" href="css/cinema.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 1. NAVBAR -->
+  <header class="cinema-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span>NOVAxLH <span class="brand-accent">Cinema</span></span>
+      </a>
+
+      <nav class="nav-actions" aria-label="Điều hướng chính">
+        <a href="#trending" class="btn btn-ghost">Trending Movies</a>
+        <!-- TODO 3A: Nối 2 nút dưới đây sang đúng trang login.html và register.html -->
+        <a href="#" class="btn btn-ghost">Đăng nhập</a>
+        <a href="#" class="btn btn-red">Đăng ký</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. HERO BANNER (1 phim nổi bật · Đã dựng sẵn) -->
+  <section class="hero-banner">
+    <div class="container hero-grid">
+      <div>
+        <h1 class="hero-title">Interstellar</h1>
+        <p class="hero-desc">
+          Nhóm phi hành gia do cựu phi công Cooper dẫn đầu vượt qua hố sâu vũ trụ để tìm hành tinh mới có thể duy trì sự sống, mang theo hy vọng cuối cùng của nhân loại.
+        </p>
+        <div class="hero-buttons">
+          <a href="#trending" class="btn btn-red">Watch Now</a>
+          <a href="#trending" class="btn btn-ghost">View Info</a>
+        </div>
+      </div>
+
+      <img src="images/poster-interstellar.jpg" alt="Poster Interstellar" class="hero-poster">
+    </div>
+  </section>
+
+  <!-- 3. TRENDING MOVIES (1 hàng 6 poster gọn đẹp) -->
+  <main id="trending" class="container section-block">
+    <div class="section-head">
+      <h2>Trending Movies</h2>
+      <span class="section-hint">Hoàn thiện đủ 6 thẻ phim thật từ thư mục images/ + TODO D trong css/style.css</span>
+    </div>
+
+    <div class="movie-row">
+      <!-- Thẻ phim mẫu #1 -->
+      <article class="movie-card">
+        <img src="images/poster-interstellar.jpg" alt="Interstellar" class="movie-poster">
+        <h3 class="movie-title">Interstellar</h3>
+        <p class="movie-meta">Sci-Fi · 2014</p>
+      </article>
+
+      <!-- Thẻ phim mẫu #2 -->
+      <article class="movie-card">
+        <img src="images/poster-whalefall.jpg" alt="Whalefall" class="movie-poster">
+        <h3 class="movie-title">Whalefall</h3>
+        <p class="movie-meta">Survival · 2026</p>
+      </article>
+
+      <!-- TODO 4: Nhân bản thêm 4 <article class="movie-card"> dùng 4 ảnh phim thật có sẵn:
+           - images/poster-avengers.jpg      (Avengers: Doomsday)
+           - images/poster-spiderman.jpg     (Spider-Man: Across the Spider-Verse)
+           - images/poster-inside-out.jpg    (Inside Out 2)
+           - images/poster-demon-slayer.jpg  (Demon Slayer: Infinity Castle)
+      -->
+    </div>
+  </main>
+
+  <footer class="cinema-footer">
+    <div class="container footer-inner">
+      <span>Copyright &copy; NOVAxLH Cinema · Thực hành JSA Buổi 6</span>
+      <span>GitHub Pages Ready</span>
+    </div>
+  </footer>
+</body>
+</html>
