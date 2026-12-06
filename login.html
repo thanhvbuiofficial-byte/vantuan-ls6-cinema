@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
   <link rel="stylesheet" href="css/cinema.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body class="auth-page">
   <main class="auth-card">
     <section>
@@ -24,6 +26,11 @@
         </div>
 
         <!-- TODO 2B: Tự viết thêm ô Password (id="login-password", type="password", required) -->
+        <div class="form-group">
+          <label for="login-pass">Password</label>
+          <input id="login-pass" type="password" class="form-input" minlength="6"  placeholder="Mời bạn nhập mật khẩu" required>
+        </div>
+
 
         <button type="submit" class="btn btn-red" style="width:100%;margin-top:6px;">
           Sign in
@@ -49,4 +56,5 @@
 
   <script src="js/auth-demo.js"></script>
 </body>
+
 </html>

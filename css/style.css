@@ -24,6 +24,30 @@
      .auth-visual { display: none; }
    } */
 
+.auth-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.auth-visual img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  .auth-card {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-visual {
+    display: none;
+  }
+}
 
 /* NAVBAR TRANG CHỦ (Đã dựng sẵn: dàn Brand sang trái, các nút sang phải) */
 .nav-inner {
@@ -100,7 +124,17 @@
      object-fit: cover;
    }
    Viết xong hãy thử xóa dòng object-fit: cover ở .movie-poster xem ảnh có bị giãn không nhé! */
+.movie-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 18px;
+}
 
+.movie-poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
 
 @media (max-width: 768px) {
   .hero-grid {

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
   <link rel="stylesheet" href="css/cinema.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body class="auth-page">
   <main class="auth-card">
     <section>
@@ -24,8 +26,15 @@
         </div>
 
         <!-- TODO 1A: Viết thêm 1 <div class="form-group"> cho Email (type="email", required) -->
-
+        <div class="form-group">
+          <label for="reg-email">Email</label>
+          <input id="reg-email" type="email" class="form-input" placeholder="Nhập email hiển thị..." required>
+        </div>
         <!-- TODO 1B: Viết thêm 1 <div class="form-group"> cho Password (type="password", minlength="6", required) -->
+        <div class="form-group">
+          <label for="reg-pass">Password</label>
+          <input id="reg-pass" type="password" class="form-input" placeholder="Nhập pass hiển thị..." required>
+        </div>
 
         <button type="submit" class="btn btn-red" style="width:100%;margin-top:6px;">
           Create new account
@@ -37,7 +46,7 @@
       <p class="auth-switch">
         Đã có tài khoản?
         <!-- TODO 1C: Sửa href="#" thành liên kết tới login.html -->
-        <a href="#">Đăng nhập ngay</a>
+        <a href="login.html">Đăng nhập ngay</a>
       </p>
       <p class="auth-switch">
         <a href="index.html" style="color:#4b5563;">&larr; Quay lại Trang chủ</a>
@@ -51,4 +60,5 @@
 
   <script src="js/auth-demo.js"></script>
 </body>
+
 </html>
